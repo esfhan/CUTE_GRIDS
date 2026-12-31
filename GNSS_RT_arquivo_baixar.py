@@ -37,7 +37,7 @@ def arquvo_baixar(url):
                 print ('found the RINEX files',fn)
                 fl.append(fn[:-1])
     
-    out_dir='./RT_dados'
+    out_dir='./CUTE_RINEX'
     os.makedirs(out_dir, exist_ok=True)#os.system('mkdir'+out_dir)
     
     for fn in fl:
